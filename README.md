@@ -1,4 +1,4 @@
-![juls](Zprofile-terminal.svg)
+-![juls](Zprofile-terminal.svg)-
 
 **Technical Project Manager & Software Developer**
 
