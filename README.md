@@ -1,4 +1,4 @@
-Portal.](Zprofile-terminal.svg)
+(Zprofile-terminal.svg)
 
 **Technical Project Manager & Software Developer**
 
