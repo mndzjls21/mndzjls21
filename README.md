@@ -1,4 +1,4 @@
-profile-terminal.svg
+![Juls, Technical Project Manager and Software Developer. My work spans requirements engineering, systems design, and QA across NUTRI MAP, StockWise, and the Supply Chain Portal.](./profile-terminal.svg)
 
 **Technical Project Manager & Software Developer**
 
