@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="184" viewBox="0 0 900 184" role="img" aria-labelledby="title desc">
+  <title id="title">Doomsday Command Matrix — Engineering and Project Lifecycle</title>
+  <desc id="desc">Five-stage delivery protocol showing Discover, Specify, Orchestrate, Engineer, and Verify workflows in an Avengers: Doomsday aesthetic.</desc>
+
+  <defs>
+    <linearGradient id="nodeBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1D12"/>
+      <stop offset="100%" stop-color="#060A07"/>
+    </linearGradient>
+    <linearGradient id="pipeGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D761C"/>
+      <stop offset="50%" stop-color="#52FF88"/>
+      <stop offset="100%" stop-color="#1D761C"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .flow { stroke-dasharray: 8 10; animation: dashFlow 2.6s linear infinite; }
+    @keyframes dashFlow { to { stroke-dashoffset: -36; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+  </style>
+
+  <rect x="0" y="0" width="900" height="184" rx="12" fill="#050706" stroke="#1E3F24" stroke-width="1.2"/>
+  <text x="24" y="25" class="mono" font-size="11" font-weight="700" fill="#C99A52" letter-spacing="2.6">COMMAND MATRIX  //  END-TO-END DELIVERY PROTOCOL</text>
+  <text x="876" y="25" text-anchor="end" class="mono" font-size="10.5" fill="#859789" letter-spacing="1.4">PHASE 01 → PHASE 05</text>
+  <line x1="24" y1="36" x2="876" y2="36" stroke="#1A3B21" stroke-width="1"/>
+
+  <!-- Energy Conduit Behind Nodes -->
+  <rect x="100" y="106.5" width="700" height="3" fill="#183D20"/>
+  <line x1="100" y1="108" x2="800" y2="108" stroke="#4EE278" stroke-width="2" class="flow"/>
+
+  <!-- Node 1: DISCOVER (x=24, w=156) -->
+  <g transform="translate(24, 52)">
+    <rect x="0" y="0" width="156" height="112" rx="8" fill="url(#nodeBg)" stroke="#296A34" stroke-width="1.2"/>
+    <text x="14" y="24" class="mono" font-size="10.5" font-weight="700" fill="#4EE278">01 // PHASE</text>
+    <text x="14" y="48" class="sans" font-size="15.5" font-weight="800" fill="#EEF2EE" letter-spacing="0.6">DISCOVER</text>
+    <line x1="14" y1="58" x2="142" y2="58" stroke="#1B4223" stroke-width="1"/>
+    <text x="14" y="77" class="sans" font-size="11.5" fill="#B5C1B7">Interviews, BPMN,</text>
+    <text x="14" y="94" class="sans" font-size="11.5" fill="#B5C1B7">DFD &amp; workflows</text>
+  </g>
+
+  <!-- Node 2: SPECIFY (x=198, w=156) -->
+  <g transform="translate(198, 52)">
+    <rect x="0" y="0" width="156" height="112" rx="8" fill="url(#nodeBg)" stroke="#296A34" stroke-width="1.2"/>
+    <text x="14" y="24" class="mono" font-size="10.5" font-weight="700" fill="#4EE278">02 // PHASE</text>
+    <text x="14" y="48" class="sans" font-size="15.5" font-weight="800" fill="#EEF2EE" letter-spacing="0.6">SPECIFY</text>
+    <line x1="14" y1="58" x2="142" y2="58" stroke="#1B4223" stroke-width="1"/>
+    <text x="14" y="77" class="sans" font-size="11.5" fill="#B5C1B7">SRS, business rules</text>
+    <text x="14" y="94" class="sans" font-size="11.5" fill="#B5C1B7">&amp; acceptance criteria</text>
+  </g>
+
+  <!-- Node 3: ORCHESTRATE (x=372, w=156) -->
+  <g transform="translate(372, 52)">
+    <rect x="0" y="0" width="156" height="112" rx="8" fill="url(#nodeBg)" stroke="#C99A52" stroke-width="1.3"/>
+    <text x="14" y="24" class="mono" font-size="10.5" font-weight="700" fill="#DFB26B">03 // PHASE</text>
+    <text x="14" y="48" class="sans" font-size="15.5" font-weight="800" fill="#EEF2EE" letter-spacing="0.4">ORCHESTRATE</text>
+    <line x1="14" y1="58" x2="142" y2="58" stroke="#4D3B1D" stroke-width="1"/>
+    <text x="14" y="77" class="sans" font-size="11.5" fill="#B5C1B7">Milestones, risk,</text>
+    <text x="14" y="94" class="sans" font-size="11.5" fill="#B5C1B7">Agile &amp; Scrum</text>
+  </g>
+
+  <!-- Node 4: ENGINEER (x=546, w=156) -->
+  <g transform="translate(546, 52)">
+    <rect x="0" y="0" width="156" height="112" rx="8" fill="url(#nodeBg)" stroke="#296A34" stroke-width="1.2"/>
+    <text x="14" y="24" class="mono" font-size="10.5" font-weight="700" fill="#4EE278">04 // PHASE</text>
+    <text x="14" y="48" class="sans" font-size="15.5" font-weight="800" fill="#EEF2EE" letter-spacing="0.6">ENGINEER</text>
+    <line x1="14" y1="58" x2="142" y2="58" stroke="#1B4223" stroke-width="1"/>
+    <text x="14" y="77" class="sans" font-size="11.5" fill="#B5C1B7">React, TypeScript,</text>
+    <text x="14" y="94" class="sans" font-size="11.5" fill="#B5C1B7">Tailwind &amp; Postgres</text>
+  </g>
+
+  <!-- Node 5: VERIFY (x=720, w=156) -->
+  <g transform="translate(720, 52)">
+    <rect x="0" y="0" width="156" height="112" rx="8" fill="url(#nodeBg)" stroke="#296A34" stroke-width="1.2"/>
+    <text x="14" y="24" class="mono" font-size="10.5" font-weight="700" fill="#4EE278">05 // PHASE</text>
+    <text x="14" y="48" class="sans" font-size="15.5" font-weight="800" fill="#EEF2EE" letter-spacing="0.6">VERIFY</text>
+    <line x1="14" y1="58" x2="142" y2="58" stroke="#1B4223" stroke-width="1"/>
+    <text x="14" y="77" class="sans" font-size="11.5" fill="#B5C1B7">Role-based QA,</text>
+    <text x="14" y="94" class="sans" font-size="11.5" fill="#B5C1B7">defects &amp; regression</text>
+  </g>
+
+  <!-- Connector Chevrons -->
+  <g fill="#4EE278">
+    <polygon points="184,103 193,108 184,113"/>
+    <polygon points="358,103 367,108 358,113"/>
+    <polygon points="532,103 541,108 532,113"/>
+    <polygon points="706,103 715,108 706,113"/>
+  </g>
+</svg>

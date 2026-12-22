@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="30" viewBox="0 0 900 30" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="divLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D761C" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#3E4942" stop-opacity="0.85"/>
+      <stop offset="44%" stop-color="#2EA043"/>
+      <stop offset="50%" stop-color="#52FF88"/>
+      <stop offset="56%" stop-color="#2EA043"/>
+      <stop offset="78%" stop-color="#3E4942" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D761C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bronzeD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3BA78"/>
+      <stop offset="100%" stop-color="#78461B"/>
+    </linearGradient>
+    <filter id="dGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="20" y="14.2" width="860" height="1.6" fill="url(#divLine)"/>
+  <!-- Left & right armor chevrons -->
+  <path d="M 380,15 L 392,9 L 404,15 L 392,21 Z" fill="#102916" stroke="#2EA043" stroke-width="1"/>
+  <path d="M 496,15 L 508,9 L 520,15 L 508,21 Z" fill="#102916" stroke="#2EA043" stroke-width="1"/>
+  <!-- Central Latverian Emerald Crest -->
+  <polygon points="450,3 465,15 450,27 435,15" fill="#09150C" stroke="url(#bronzeD)" stroke-width="1.6"/>
+  <polygon points="450,8 458,15 450,22 442,15" fill="#4EE278" filter="url(#dGlow)"/>
+</svg>

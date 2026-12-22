@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="222" viewBox="0 0 900 222" role="img" aria-labelledby="title desc">
+  <title id="title">Classified Incursion Dossiers — Selected Work</title>
+  <desc id="desc">Three Avengers: Doomsday styled project dossier cards highlighting NUTRI MAP, StockWise and MarketMate, and the Supply Chain Portal.</desc>
+
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1810"/>
+      <stop offset="100%" stop-color="#050806"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1D761C"/>
+      <stop offset="50%" stop-color="#4EE278"/>
+      <stop offset="100%" stop-color="#1D761C"/>
+    </linearGradient>
+    <linearGradient id="frameMetal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#768178"/>
+      <stop offset="50%" stop-color="#29342D"/>
+      <stop offset="100%" stop-color="#1C4924"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .sans { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .blink { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+  </style>
+
+  <!-- Header Strip -->
+  <rect x="0" y="0" width="900" height="222" rx="12" fill="#050706" stroke="#1E3F24" stroke-width="1.2"/>
+  <text x="24" y="25" class="mono" font-size="11" font-weight="700" fill="#C99A52" letter-spacing="2.6">CLASSIFIED DOSSIERS  //  FLAGSHIP OPERATIONS</text>
+  <text x="876" y="25" text-anchor="end" class="mono" font-size="10.5" fill="#4EE278" letter-spacing="1.4">3 ACTIVE SYSTEMS</text>
+  <line x1="24" y1="36" x2="876" y2="36" stroke="#1A3B21" stroke-width="1"/>
+
+  <!-- Card 1: NUTRI MAP -->
+  <g transform="translate(24, 50)">
+    <rect x="0" y="0" width="272" height="154" rx="8" fill="url(#panelBg)" stroke="url(#frameMetal)" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="url(#topAccent)"/>
+
+    <circle cx="18" cy="23" r="3.2" fill="#4EE278" class="blink" filter="url(#softGlow)"/>
+    <text x="29" y="26.5" class="mono" font-size="10.5" fill="#859789" letter-spacing="1.5">DOSSIER 01 // THESIS</text>
+
+    <text x="16" y="54" class="sans" font-size="18" font-weight="800" fill="#EEF2EE" letter-spacing="0.5">NUTRI MAP</text>
+    <text x="16" y="72" class="mono" font-size="10.2" font-weight="700" fill="#C99A52">REQUIREMENTS &amp; SYSTEMS ANALYSIS</text>
+
+    <text x="16" y="96" class="sans" font-size="12" fill="#BCC6BE">Offline-first Operation Timbang Plus</text>
+    <text x="16" y="113" class="sans" font-size="12" fill="#BCC6BE">forms, encrypted sync &amp; GIS oversight.</text>
+
+    <rect x="16" y="126" width="84" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="58" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">OFFLINE</text>
+    <rect x="108" y="126" width="60" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="138" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">GIS</text>
+    <rect x="176" y="126" width="80" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="216" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">SYNC/RBAC</text>
+  </g>
+
+  <!-- Card 2: StockWise & MarketMate -->
+  <g transform="translate(314, 50)">
+    <rect x="0" y="0" width="272" height="154" rx="8" fill="url(#panelBg)" stroke="url(#frameMetal)" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="url(#topAccent)"/>
+
+    <circle cx="18" cy="23" r="3.2" fill="#4EE278" class="blink" filter="url(#softGlow)"/>
+    <text x="29" y="26.5" class="mono" font-size="10.5" fill="#859789" letter-spacing="1.5">DOSSIER 02 // COMMERCE</text>
+
+    <text x="16" y="54" class="sans" font-size="18" font-weight="800" fill="#EEF2EE" letter-spacing="0.5">STOCKWISE</text>
+    <text x="16" y="72" class="mono" font-size="10.2" font-weight="700" fill="#C99A52">TECH LEAD &amp; PROJECT PLANNING</text>
+
+    <text x="16" y="96" class="sans" font-size="12" fill="#BCC6BE">Smart Restock Planner &amp; MarketMate</text>
+    <text x="16" y="113" class="sans" font-size="12" fill="#BCC6BE">near-expiry promotions on tight budgets.</text>
+
+    <rect x="16" y="126" width="76" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="54" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">PROFIT</text>
+    <rect x="100" y="126" width="76" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="138" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">VOLUME</text>
+    <rect x="184" y="126" width="72" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="220" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">PROMOS</text>
+  </g>
+
+  <!-- Card 3: Supply Chain Portal -->
+  <g transform="translate(604, 50)">
+    <rect x="0" y="0" width="272" height="154" rx="8" fill="url(#panelBg)" stroke="url(#frameMetal)" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="url(#topAccent)"/>
+
+    <circle cx="18" cy="23" r="3.2" fill="#4EE278" class="blink" filter="url(#softGlow)"/>
+    <text x="29" y="26.5" class="mono" font-size="10.5" fill="#859789" letter-spacing="1.5">DOSSIER 03 // LOGISTICS</text>
+
+    <text x="16" y="54" class="sans" font-size="18" font-weight="800" fill="#EEF2EE" letter-spacing="0.5">SUPPLY CHAIN</text>
+    <text x="16" y="72" class="mono" font-size="10.2" font-weight="700" fill="#C99A52">WORKFLOW ANALYSIS &amp; QA</text>
+
+    <text x="16" y="96" class="sans" font-size="12" fill="#BCC6BE">End-to-end delivery handoff tracing,</text>
+    <text x="16" y="113" class="sans" font-size="12" fill="#BCC6BE">RBAC verification &amp; defect tracking.</text>
+
+    <rect x="16" y="126" width="60" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="46" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">RBAC</text>
+    <rect x="84" y="126" width="84" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="126" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">QA SUITES</text>
+    <rect x="176" y="126" width="80" height="18" rx="4" fill="#0F2C17" stroke="#266C32" stroke-width="0.8"/>
+    <text x="216" y="138.5" text-anchor="middle" class="mono" font-size="9.5" fill="#78F09B">DISPATCH</text>
+  </g>
+</svg>
