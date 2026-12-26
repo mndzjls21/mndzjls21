@@ -151,3 +151,5 @@ I enjoy talking with people who build software around real workflows — especia
 <div align="center">
   <img src="./assets/doomsday-footer.svg" alt="Great architecture begins in the ordinary workday — Julius Ceasar Mendoza, Mr. Nuetrino, Manila, Philippines" width="100%" />
 </div>
+
+123
